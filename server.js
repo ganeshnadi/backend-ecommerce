@@ -25,6 +25,10 @@ app.use('/api/admin',require('./routes/productRoutes'))
 app.get('/',(req,res)=>{
     res.send('welcome to the api')
 })
+
+app.get('/get',(req,res)=>{
+    res.send("hello")
+})
 //error Handler
 app.use(errorHandler)
 //port
